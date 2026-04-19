@@ -29,4 +29,4 @@
 4. اضغط على F5 في Visual Studio؛ سيفتح النظام تلقائياً على واجهة Swagger.
 
 ---
-**Prepared by:** Osama
+**Prepared by:** Osama Moshtak
