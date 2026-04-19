@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Readme.md" />
+  </Folder>
   <Project Path="CarCompany/CarsCompany.Domain.csproj" />
   <Project Path="CarsCompany.Application/CarsCompany.Application.csproj" />
   <Project Path="CarsCompany.Infrastructure/CarsCompany.Infrastructure.csproj" />
