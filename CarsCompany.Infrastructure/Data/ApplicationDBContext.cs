@@ -10,6 +10,7 @@ namespace CarsCompany.Infrastructure.Data;
 
 
      public DbSet<Car> Cars{  get; set; }
-
-    }
+     public DbSet<Invoice> Invoices { get; set; }
+     public DbSet<InvoiceDetail> InvoiceDetails { get; set; }
+}
 

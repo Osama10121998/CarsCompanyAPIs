@@ -21,6 +21,8 @@ namespace CarsCompany.WebApi.Controllers
             var response = await _carService.GetAllCarsAsync(pageNumber, pageSize);
             return Ok(response);
         }
+
+
         [HttpGet("GetByIdCar/{id}")]
         public async Task<IActionResult> GetById(int id)
         {
@@ -28,6 +30,7 @@ namespace CarsCompany.WebApi.Controllers
             if (response.Result.ErrNo == 404) return NotFound(response);
             return Ok(response);
         }
+
 
         [HttpPost("AddCar")]
         public async Task<IActionResult> Add([FromBody] CarsCompanyApiRequest request)
@@ -40,6 +43,8 @@ namespace CarsCompany.WebApi.Controllers
             return BadRequest(response);
         }
 
+
+
         [HttpPut("EditCar/{id}")]
         public async Task<IActionResult> Update(int id, [FromBody] CarsCompanyApiRequest request)
         {
@@ -47,6 +52,8 @@ namespace CarsCompany.WebApi.Controllers
             if (response.Result.ErrNo == 404) return NotFound(response);
             return Ok(response);
         }
+
+
 
         [HttpDelete("DeleteCar/{id}")]
         public async Task<IActionResult> Delete(int id)
